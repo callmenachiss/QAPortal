@@ -14,14 +14,14 @@ const Home = () => {
       id: 'button',
       title: 'Buttons',
       description: 'Interact with various button types',
-      icon: '🔘',
+      icon: '▶️',
       path: '/exercises/button'
     },
     {
       id: 'radio',
       title: 'Radio Buttons',
       description: 'Work with radio button groups',
-      icon: '⚪',
+      icon: '⭕',
       path: '/exercises/radio'
     },
     {

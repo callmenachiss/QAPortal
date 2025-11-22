@@ -48,7 +48,7 @@ const Login = () => {
                     id="username"
                     value={username}
                     onChange={(e) => setUsername(e.target.value)}
-                    placeholder="Enter username"
+                    placeholder="Enter your username"
                   />
                 </div>
                 <div className="mb-3">
@@ -61,7 +61,7 @@ const Login = () => {
                     id="password"
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
-                    placeholder="Enter password"
+                    placeholder="Enter your password"
                   />
                 </div>
                 <button type="submit" className="btn btn-primary w-100 mb-3">
